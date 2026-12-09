@@ -1,5 +1,5 @@
 package: community.lazycat.app.open-seo
-version: 0.1.34
+version: 0.1.35
 name: OpenSEO
 description: "Open source alternative to Semrush and Ahrefs: keyword research, backlinks, rank tracking, site audits, and AI-powered SEO analysis. Self-hosted."
 min_os_version: 1.5.0
